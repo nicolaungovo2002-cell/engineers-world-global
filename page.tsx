@@ -1,6 +1,6 @@
 'use client';
 import { useEffect, useState, type FormEvent } from 'react';
-import { supabase } from '../lib/supabase';
+import { supabase } from './app/lib/supabase';
 
 export default function Home() {
  const [email,setEmail]=useState(''), [password,setPassword]=useState(''), [name,setName]=useState('');
